@@ -77,7 +77,7 @@ Top predictive features identified via Random Forest's built-in feature importan
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/harshkg948/lung-cancer-risk-prediction
+git clone https://github.com/Tejasviii474/lung-cancer-risk-prediction
 cd lung-cancer-risk-prediction
 ```
 
@@ -89,6 +89,8 @@ pip install -r requirements.txt
 ### 3. Run the notebook
 Open `lung_cancer_ml_upgraded.ipynb` in Jupyter and run all cells.  
 This trains the model and saves: `model.pkl`, `scaler.pkl`, `label_encoder.pkl`, `feature_names.pkl`
+
+> **Note:** Model artifacts (`.pkl` files) are **not tracked in Git** — they are listed in `.gitignore` to keep the repo lightweight. You **must** run the notebook to generate them before launching the app.
 
 ### 4. Launch the Streamlit app
 ```bash
@@ -104,7 +106,7 @@ lung-cancer-risk-prediction/
 │
 ├── lung_cancer_ml_upgraded.ipynb   # Full ML pipeline notebook
 ├── app.py                          # Streamlit web application
-├── cancer patient data sets.csv    # Dataset
+├── cancer_patient_data.csv          # Dataset
 ├── requirements.txt                # Dependencies
 ├── model.pkl                       # Saved best model (generated)
 ├── scaler.pkl                      # Fitted scaler (generated)
