@@ -1,6 +1,40 @@
-"model.pkl" 
-"scaler.pkl" 
-"label_encoder.pkl" 
-"feature_names.pkl" 
-"__pycache__/" 
-".ipynb_checkpoints/" 
+# Model artifacts (regenerate via notebook)
+model.pkl
+scaler.pkl
+label_encoder.pkl
+feature_names.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+
+# Logs
+*.log
